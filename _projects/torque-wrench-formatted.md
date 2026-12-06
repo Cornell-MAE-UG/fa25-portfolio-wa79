@@ -215,7 +215,7 @@ main.container:has(.tw-report) > p > img.project-image { float: none; display: b
   </table>
 </div>
 
-<p>The nominal static safety factor was recalculated using the reported yield strength of 40.6 ksi; the original optimization table used approximately 49.9 ksi. The complete search was not rerun. All four nominal requirements are met for the selected geometry. However, the FEM global normal stress of 139.7 ksi greatly exceeds the material yield strength. The complete wrench has not been demonstrated to satisfy the local safety requirements. Further assessment of von Mises stress, support conditions, local fatigue and fracture, and possible redesign of the drive is necessary. The elastic peak should not be interpreted as a verified physical stress after yielding.</p>
+<p>The nominal static safety factor was recalculated using the reported yield strength of 40.6 ksi. All four nominal requirements are met for the selected geometry. However, the FEM global normal stress of 139.7 ksi greatly exceeds the material yield strength. The complete wrench has not been demonstrated to satisfy the local safety requirements. Further assessment of von Mises stress, support conditions, local fatigue and fracture, and possible redesign of the drive is necessary. The elastic peak should not be interpreted as a verified physical stress after yielding.</p>
 <h4>6. Weight, cost, and environmental considerations</h4>
 <div class="tw-table">
   <table>

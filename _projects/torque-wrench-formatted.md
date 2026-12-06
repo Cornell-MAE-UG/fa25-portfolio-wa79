@@ -87,7 +87,7 @@ main.container:has(.tw-report) > p > img.project-image { float: none; display: b
 <p>The maximum FEM normal stress of approximately 128 ksi is substantially higher than the analytical value of 35.556 ksi. The analytical beam model predicts nominal bending stress and does not resolve stress concentrations at the drive–handle intersection. The sharp reentrant corners in the baseline may introduce stress singularities, making the peak stress mesh-dependent.</p>
 <p>As an additional comparison, I sampled the longitudinal normal stress along the outer surface of the handle. The maximum path stress was 33.928 ksi, approximately 4.6% below the analytical prediction. This agreement supports the beam model for nominal handle stresses, but does not establish the accuracy of the global peak. A fillet was therefore introduced in the improved design.</p>
 <figure class="tw-figure">
-  <a href="{{ '/assets/images/baseline_max_alongpath.png' | relative_url }}"><img src="{{ '/assets/images/baseline_max_alongpath.png' | relative_url }}" alt="Baseline stress path" loading="lazy"></a>
+  <a href="{{ '/assets/images/baseline_normal_alongpath.png' | relative_url }}"><img src="{{ '/assets/images/baseline_normal_alongpath.png' | relative_url }}" alt="Baseline stress path" loading="lazy"></a>
   <figcaption>Figure 3. Additional path-based stress assessment along the baseline handle.</figcaption>
 </figure>
 

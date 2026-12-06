@@ -3,7 +3,7 @@ layout: project
 title: Torque Wrench Design and Structural Optimization
 description: Analytical design optimization and finite element assessment of a 600 in-lbf torque wrench.
 technologies: [MATLAB, Autodesk Fusion, ANSYS Mechanical, Granta EduPack]
-image: /assets/images/torque-wrench/cad.png
+image: /assets/images/design_dimensions_cad.png
 ---
 
 This MAE 3270 Mechanics of Materials project investigates the design of a non-ratcheting, 3/8-inch-drive torque wrench rated for 600 in-lbf. The objective is to maximize sensitivity while attaining at least 1 in of deflection, a static safety factor of 2, a fracture safety factor of 2 for a 0.04-in crack, and a fatigue stress safety factor of 1.5 for 100,000 fully reversed loading cycles.

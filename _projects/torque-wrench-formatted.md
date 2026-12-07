@@ -93,7 +93,7 @@ main.container:has(.tw-report) > p > img.project-image { float: none; display: b
 
 <h4>2. How do the FEM and hand-calculated displacements compare? If they differ, why?</h4>
 <p>The FEM load-point deformation of 0.46732 in is 10.9% greater than the analytical prediction of 0.4214 in. Overall deformation is governed primarily by the global bending stiffness of the handle and is less sensitive to local stress concentrations. Additional compliance from drive torsion, transverse shear, and local deformation at the drive–handle transition may explain the difference. The FEM result is total deformation rather than an independently verified directional indicator displacement.</p>
-<h2>2. Your Design</h2>
+<h2>2. Improved Design</h2>
 <h3>2.1. Results</h3>
 <h4>1. CAD model and key dimensions</h4>
 <figure class="tw-figure">
